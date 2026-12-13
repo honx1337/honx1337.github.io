@@ -91,7 +91,9 @@ export default function Gallery({ vosClicked, onBryceTripleClick }) {
         </article>
 
         <article>
-          <img src={`${import.meta.env.BASE_URL}Zdjecia_agentow/Alan_Noel.webp" alt="Agent Alan Noel`} />
+          <img src={`${import.meta.env.BASE_URL}Zdjecia_agentow/Alan_Noel.webp`}
+          alt="Agent Alan Noel"
+          />
           <h3>Alan Noel</h3>
           <p>
             <strong>Stanowisko:</strong> Netrunner
