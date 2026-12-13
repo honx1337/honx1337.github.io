@@ -50,7 +50,7 @@ export default function Gallery({ vosClicked, onBryceTripleClick }) {
       <div className="agenci-grid">
         <article>
           <img
-            src="Zdjecia_agentow/Magnificent_Curtis_Infobox_CPRED.webp"
+            src="${import.meta.env.BASE_URL}Zdjecia_agentow/Magnificent_Curtis_Infobox_CPRED.webp"
             alt="Magnificent Curtis"
           />
           <h3>Magnificent Curtis</h3>
@@ -66,7 +66,7 @@ export default function Gallery({ vosClicked, onBryceTripleClick }) {
 
         <article>
           <img
-            src="Zdjecia_agentow/Bryce_Mosley_Infobox_CP2077.webp"
+            src="${import.meta.env.BASE_URL}Zdjecia_agentow/Bryce_Mosley_Infobox_CP2077.webp"
             alt="Agent Bryce Mosley"
             onClick={handleBryceClick}
             style={{ cursor: 'pointer' }}
@@ -91,7 +91,7 @@ export default function Gallery({ vosClicked, onBryceTripleClick }) {
         </article>
 
         <article>
-          <img src="Zdjecia_agentow/Alan_Noel.webp" alt="Agent Alan Noel" />
+          <img src="${import.meta.env.BASE_URL}Zdjecia_agentow/Alan_Noel.webp" alt="Agent Alan Noel" />
           <h3>Alan Noel</h3>
           <p>
             <strong>Stanowisko:</strong> Netrunner
